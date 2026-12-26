@@ -12,6 +12,7 @@ A curated list of quality tutorials & articles.
 
 - [3D Printing & CAD](#3d-printing--cad)
 - [Electronics & PCB design](#electronics--pcb-design)
+- [Software](#software)
 - [Misc](#misc)
 
 # 3D Printing & CAD {#3d-printing--cad}
@@ -22,6 +23,10 @@ A curated list of quality tutorials & articles.
 
 - **[KiCad 9 hardware design tutorial (1/2): schematic (Phil’s Lab)](https://www.youtube.com/watch?v=O-zNn5k5Bn4)** — **MSPM0** board in [**KiCad 9**](https://www.kicad.org/): schematic, libraries, power, USB-C/SWD, ERC, footprints. (~2 h; part 1 of 2.)
 - **[KiCad 9 hardware design tutorial (2/2): PCB (Phil’s Lab)](https://www.youtube.com/watch?v=igQWdVGZGpI)** — Same design in [**KiCad 9**](https://www.kicad.org/): layout, routing, DRC, silk, fab outputs, ordering PCBs. (~2.5 h; watch part 1 first.)
+
+# Software {#software}
+
+- **[debian-policy](https://www.debian.org/doc/debian-policy/)**: Debian software packaging policy.
 
 # Misc {#misc}
 
